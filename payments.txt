@@ -1,0 +1,28 @@
+20424$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://WINTERCLOTHES$$_$$location\\:://mall$$_$$amount\\:://50.0$$_$$tags\\:://shirt,pants,sweater$$_$$additionalInfo\\:://winter clothes
+20425$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://book$$_$$location\\:://borders$$_$$amount\\:://19.99$$_$$tags\\:://road atlas$$_$$additionalInfo\\:://nice book
+20426$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://sandwich$$_$$location\\:://grocery$$_$$amount\\:://7.99$$_$$tags\\:://sandwich,food$$_$$additionalInfo\\:://
+20427$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://gas$$_$$location\\:://shell$$_$$amount\\:://40$$_$$tags\\:://gas,car,vehicle$$_$$additionalInfo\\:://full tank of gas
+20428$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://parking ticket$$_$$location\\:://street$$_$$amount\\:://200$$_$$tags\\:://ticket,parking$$_$$additionalInfo\\:://parked near fire hydrant
+20432$$_$$TYPE_RECURRING_PAYMENT$$_$$name\\:://netflix$$_$$location\\:://online$$_$$amount\\:://15$$_$$tags\\:://movies,online$$_$$schedule\\:://2678400$$_$$additionalInfo\\:://
+20433$$_$$TYPE_RECURRING_PAYMENT$$_$$name\\:://insurance$$_$$location\\:://online$$_$$amount\\:://150$$_$$tags\\:://car insurance, vehicle$$_$$schedule\\:://2678400$$_$$additionalInfo\\:://
+20434$$_$$TYPE_RECURRING_PAYMENT$$_$$name\\:://phone bill$$_$$location\\:://online$$_$$amount\\:://100$$_$$tags\\:://phone,bill$$_$$schedule\\:://2678400$$_$$additionalInfo\\:://phone cell phone service
+20438$$_$$TYPE_RECURRING_PAYMENT$$_$$name\\:://rent$$_$$location\\:://online$$_$$amount\\:://2000$$_$$tags\\:://apartent,rent,house$$_$$schedule\\:://2678400$$_$$additionalInfo\\:://
+20439$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://bagel$$_$$location\\:://bagel shop$$_$$amount\\:://5$$_$$tags\\:://food, breakfast$$_$$additionalInfo\\:://hungry
+20440$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://train$$_$$location\\:://train station$$_$$amount\\:://5.50$$_$$tags\\:://train$$_$$additionalInfo\\:://needed to take the train
+20441$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://notebook$$_$$location\\:://staples$$_$$amount\\:://4.99$$_$$tags\\:://notebook$$_$$additionalInfo\\:://
+20424$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://groceries$$_$$location\\:://whole foods$$_$$amount\\:://130.0$$_$$tags\\:://food, groceries, goods$$_$$additionalInfo\\:://some groceries
+20423$$_$$TYPE_RECURRING_PAYMENT$$_$$name\\:://internet$$_$$location\\:://online$$_$$amount\\:://200$$_$$tags\\:://internet, home$$_$$schedule\\:://2678400$$_$$additionalInfo\\:://internet
+20425$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://shoes$$_$$location\\:://mall$$_$$amount\\:://125$$_$$tags\\:://shoes, clothing$$_$$additionalInfo\\:://nice shoes
+20393$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://pizza$$_$$location\\:://pizza shop$$_$$amount\\:://20$$_$$tags\\:://food, pizza$$_$$additionalInfo\\:://
+20394$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://gift$$_$$location\\:://mall$$_$$amount\\:://75$$_$$tags\\:://gift$$_$$additionalInfo\\:://bought a gift
+20399$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://gas$$_$$location\\:://gas station$$_$$amount\\:://40$$_$$tags\\:://gas, car$$_$$additionalInfo\\:://
+20410$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://car food$$_$$location\\:://grocery store$$_$$amount\\:://20$$_$$tags\\:://cat, food$$_$$additionalInfo\\:://cat food
+20418$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://mouse$$_$$location\\:://online$$_$$amount\\:://59.99$$_$$tags\\:://computer mouse$$_$$additionalInfo\\:://needed new mouse
+20403$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://coffee$$_$$location\\:://coffee shop$$_$$amount\\:://4$$_$$tags\\:://coffee,breakfast$$_$$additionalInfo\\:://iced coffee
+20420$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://watch$$_$$location\\:://mall$$_$$amount\\:://19.99$$_$$tags\\:://watch, clothing$$_$$additionalInfo\\:://
+20423$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://pie$$_$$location\\:://pie store$$_$$amount\\:://20$$_$$tags\\:://pie, food$$_$$additionalInfo\\:://cherry pie
+20422$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://bike$$_$$location\\:://bike store$$_$$amount\\:://300$$_$$tags\\:://bike$$_$$additionalInfo\\:://
+20431$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://chips$$_$$location\\:://store$$_$$amount\\:://2$$_$$tags\\:://chips, food$$_$$additionalInfo\\:://
+20429$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://bottle of water$$_$$location\\:://grocery store$$_$$amount\\:://2$$_$$tags\\:://water, beverage$$_$$additionalInfo\\:://
+20427$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://eggs$$_$$location\\:://store$$_$$amount\\:://10$$_$$tags\\:://eggs$$_$$additionalInfo\\:://
+20109$$_$$TYPE_ONE_TIME_PAYMENT$$_$$name\\:://shoes$$_$$location\\:://mall$$_$$amount\\:://100$$_$$tags\\:://clothing$$_$$additionalInfo\\:://green shoes
